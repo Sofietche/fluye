@@ -2,26 +2,26 @@ export const THEMES = {
   familia: {
     id: 'familia',
     name: 'Familia',
-    color: '#FFB366', // Naranja más suave
-    gradient: ['#FFF4E6', '#FFD4A3', '#FFB366', '#FF9A4D'] // Gradiente suave naranja-melocotón
+    color: '#eb5823',
+    gradient: ['#FFE3D2', '#FFB796', '#EB5823', '#C44714']
   },
   amigos: {
     id: 'amigos',
     name: 'Amigos',
-    color: '#FF6B9D', // Fucsia más suave
-    gradient: ['#FFE5F0', '#FFB8D9', '#FF6B9D', '#E91E63'] // Gradiente suave rosa-fucsia
+    color: '#fb7284',
+    gradient: ['#FFD2D9', '#FF9DB1', '#FB7284', '#F24B6A']
   },
   amor: {
     id: 'amor',
     name: 'Amor',
-    color: '#E57373', // Rojo más suave
-    gradient: ['#FFEBEE', '#FFCDD2', '#E57373', '#C62828'] // Gradiente suave rojo-rosado
+    color: '#b21e00',
+    gradient: ['#FFD3CC', '#FF8B73', '#B21E00', '#7A1200']
   },
   fiesta: {
     id: 'fiesta',
     name: 'Fiesta',
-    color: '#5C6BC0', // Azul más suave
-    gradient: ['#E8EAF6', '#9FA8DA', '#5C6BC0', '#3949AB'] // Gradiente suave azul lavanda
+    color: '#1b0e38',
+    gradient: ['#0C071A', '#24104A', '#1B0E38', '#4A2477']
   }
 };
 
